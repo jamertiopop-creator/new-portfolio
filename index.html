@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jamer — Développeur web : sites, applications et bases de données</title>
+  <meta name="description" content="Portfolio de Jamer, étudiant en Génie Informatique à Douala : création de sites web, applications web (HTML, CSS, JavaScript, Python) et bases de données MySQL.">
+  <meta name="author" content="Kuete Tiopop Junior Jamer">
+  <meta name="theme-color" content="#f6f5f1">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Jamer — Développeur web">
+  <meta property="og:description" content="Sites web, applications web et bases de données. Découvrez mes compétences et mes services.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23234a7a'/%3E%3Ctext x='16' y='22.5' font-size='19' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3EJ%3C/text%3E%3C/svg%3E">
+
+  <!-- Applique le thème avant l'affichage pour éviter un flash : choix enregistré, sinon préférence du système -->
+  <script>
+    (function () {
+      var r = document.documentElement;
+      r.classList.add("js");
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "dark" && t !== "light") {
+        t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      r.setAttribute("data-theme", t);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Kuete Tiopop Junior Jamer",
+    "jobTitle": "Développeur web",
+    "email": "jamertiopop@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Douala", "addressCountry": "CM" }
+  }
+  </script>
+</head>
+<body>
+  <!-- Icônes (sprite SVG) : utilisées avec <svg class="icon"><use href="#i-nom"/></svg> -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+    <symbol id="i-diagram" viewBox="0 0 24 24"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ====================== NAVIGATION ====================== -->
+  <header id="header" class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#accueil" aria-label="Jamer, retour à l'accueil">Jamer<span>.</span></a>
+
+      <nav aria-label="Navigation principale">
+        <ul id="navMenu" class="nav-menu">
+          <li><a class="nav-link" href="#accueil">Accueil</a></li>
+          <li><a class="nav-link" href="#apropos">À propos</a></li>
+          <li><a class="nav-link" href="#competences">Compétences</a></li>
+          <li><a class="nav-link" href="#services">Services</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Icône du mode actuel : soleil = clair, lune = sombre. Le libellé décrit l'action. -->
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Activer le mode sombre">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+        <button id="navToggle" class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ====================== ACCUEIL ====================== -->
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Bonjour, je suis Jamer.</p>
+          <h1>Je transforme vos idées en expériences web fonctionnelles et élégantes.</h1>
+          <p class="lead">Étudiant en Génie Informatique, je conçois des sites web, des applications web et des bases de données : du schéma des données jusqu'à l'interface que voit l'utilisateur.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#competences">Voir mes compétences <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-secondary" href="#contact">Me contacter</a>
+          </div>
+
+          <ul class="tech-list" aria-label="Technologies maîtrisées">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>MySQL</li>
+          </ul>
+        </div>
+
+        <!-- Photo : placez votre image dans assets/photo.jpg (ou changez le chemin ci-dessous).
+             Sans image, une initiale s'affiche à la place. -->
+        <figure class="portrait" id="portrait">
+          <div class="portrait-frame">
+            <img id="portraitImg" src="1000036840.jpg" width="400" height="500" alt="Portrait de Jamer, développeur web" fetchpriority="high">
+            
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ====================== À PROPOS ====================== -->
+    <section id="apropos" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">À propos</p>
+          <h2>Un développeur qui aime comprendre ce qui se passe derrière l'écran.</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>Je suis étudiant en DUT Génie Informatique à l'IUT de Douala. Le développement web est un terrain idéal pour apprendre : on écrit quelques lignes, on recharge la page, et on voit tout de suite le résultat.</p>
+            <p>Je crée des sites et des applications avec HTML, CSS, JavaScript et Python, et je m'intéresse autant à ce qu'il y a derrière : modéliser les données (MCD, MLD, dictionnaire de données) puis les structurer proprement dans une base SQL.</p>
+            <p>Pour moi, un bon site est d'abord clair et utile : rapide à charger, lisible sur un téléphone, simple à faire évoluer. Le reste vient ensuite.</p>
+            <p>Mon objectif : progresser sur des projets concrets et saisir des occasions (stage, mission, collaboration) de construire des outils web pour de vrais utilisateurs.</p>
+          </div>
+
+          <aside class="card facts reveal" aria-label="En bref">
+            <dl>
+              <div><dt>Formation</dt><dd>DUT Génie Informatique, IUT de Douala</dd></div>
+              <div><dt>Localisation</dt><dd>Douala, Cameroun</dd></div>
+              <div><dt>Domaines</dt><dd>Développement web, bases de données, modélisation</dd></div>
+              <div><dt>Contact</dt><dd><a href="#contact">Écrivez-moi via le formulaire</a></dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== COMPÉTENCES ====================== -->
+    <section id="competences" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Compétences</p>
+          <h2>Ce que je sais faire, de l'interface aux données.</h2>
+        </header>
+
+        <div class="grid grid-skills">
+          <article class="card skill reveal">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-layout"/></svg>
+            <h3>Frontend</h3>
+            <ul class="skill-list">
+              <li><strong>HTML5</strong><span>Structure sémantique et accessible des pages</span></li>
+              <li><strong>CSS3</strong><span>Mise en page, responsive design, animations</span></li>
+              <li><strong>JavaScript</strong><span>Interactions et logique côté navigateur</span></li>
+            </ul>
+          </article>
+
+          <article class="card skill reveal">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-server"/></svg>
+            <h3>Backend</h3>
+            <ul class="skill-list">
+              <li><strong>Python</strong><span>Programmation et développement de la partie serveur, par exemple avec Flask</span></li>
+            </ul>
+          </article>
+
+          <article class="card skill reveal">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-database"/></svg>
+            <h3>Bases de données</h3>
+            <ul class="skill-list">
+              <li><strong>MySQL</strong><span>Création et administration de bases de données</span></li>
+              <li><strong>SQL</strong><span>Requêtes, jointures, contraintes</span></li>
+              <li><strong>Conception</strong><span>Modélisation et structuration des données</span></li>
+            </ul>
+          </article>
+
+          <article class="card skill reveal">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-diagram"/></svg>
+            <h3>Conception informatique</h3>
+            <ul class="skill-list">
+              <li><strong>MCD</strong><span>Modèle conceptuel de données</span></li>
+              <li><strong>MLD</strong><span>Modèle logique de données</span></li>
+              <li><strong>Dictionnaire de données</strong><span>Description précise de chaque donnée</span></li>
+              <li><strong>Systèmes d'information</strong><span>Analyse et conception</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== SERVICES ====================== -->
+    <section id="services" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Services</p>
+          <h2>Comment je peux vous aider.</h2>
+        </header>
+
+        <div class="grid grid-services">
+          <article class="card card-hover service reveal">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-layout"/></svg>
+            <h3>Sites web vitrines</h3>
+            <p>Présentez votre activité avec un site clair, rapide et agréable à lire sur tous les écrans.</p>
+          </article>
+          <article class="card card-hover service reveal">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-code"/></svg>
+            <h3>Sites web dynamiques</h3>
+            <p>Des pages qui réagissent : contenus gérables, formulaires, espaces d'administration.</p>
+          </article>
+          <article class="card card-hover service reveal">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-bag"/></svg>
+            <h3>Plateformes e-commerce</h3>
+            <p>Catalogue, panier et commandes : une boutique en ligne pensée pour vos clients.</p>
+          </article>
+          <article class="card card-hover service reveal">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-database"/></svg>
+            <h3>Bases de données</h3>
+            <p>Conception, création et gestion de bases de données fiables et bien organisées.</p>
+          </article>
+          <article class="card card-hover service reveal">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-diagram"/></svg>
+            <h3>Modélisation des systèmes d'information</h3>
+            <p>MCD, MLD et dictionnaire de données pour poser des bases solides avant de coder.</p>
+          </article>
+          <article class="card card-hover service reveal">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-tool"/></svg>
+            <h3>Maintenance et amélioration</h3>
+            <p>Corrections, mises à jour et évolutions de votre site existant.</p>
+          </article>
+          <article class="card card-hover service reveal">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-phone"/></svg>
+            <h3>Interfaces modernes et responsives</h3>
+            <p>Des interfaces soignées qui s'adaptent aux téléphones, tablettes et ordinateurs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== PROCESSUS ====================== -->
+    <section id="processus" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Processus de travail</p>
+          <h2>Cinq étapes, de l'idée à la mise en ligne.</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="reveal">
+            <h3>Analyse des besoins</h3>
+            <p>Comprendre votre activité, vos utilisateurs et ce que le site doit accomplir.</p>
+          </li>
+          <li class="reveal">
+            <h3>Conception et planification</h3>
+            <p>Structure des pages, modèle de données, choix techniques et calendrier.</p>
+          </li>
+          <li class="reveal">
+            <h3>Développement et intégration</h3>
+            <p>Réalisation des pages, des fonctionnalités et de la base de données.</p>
+          </li>
+          <li class="reveal">
+            <h3>Tests et corrections</h3>
+            <p>Vérification sur différents écrans et navigateurs, puis ajustements.</p>
+          </li>
+          <li class="reveal">
+            <h3>Livraison et maintenance</h3>
+            <p>Mise en ligne, prise en main et suivi pour faire évoluer le projet.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ====================== CONTACT ====================== -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Contact</p>
+          <h2>Parlons de votre projet.</h2>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p>Un site à créer, une base de données à concevoir, une question ? Écrivez-moi : je réponds dès que possible.</p>
+
+            <ul class="contact-list">
+              <li>
+                <a href="mailto:jamertiopop@gmail.com" data-link="email">
+                  <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                  <span data-text="email">jamertiopop@gmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://wa.me/237654793535" data-link="whatsapp" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>
+                  <span>WhatsApp</span>
+                </a>
+              </li>
+              <li data-social="github" hidden><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></li>
+              <li data-social="linkedin" hidden><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a></li>
+              <li data-social="instagram" hidden><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg><span>Instagram</span></a></li>
+              <li data-social="facebook" hidden><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg><span>Facebook</span></a></li>
+            </ul>
+          </div>
+
+          <form id="contactForm" class="card contact-form reveal" novalidate>
+            <div class="field">
+              <label for="nom">Nom</label>
+              <input id="nom" name="nom" type="text" autocomplete="name" maxlength="120" required aria-describedby="err-nom">
+              <p id="err-nom" class="field-error"></p>
+            </div>
+            <div class="field">
+              <label for="email">Adresse e-mail</label>
+              <input id="email" name="email" type="email" autocomplete="email" maxlength="255" required aria-describedby="err-email">
+              <p id="err-email" class="field-error"></p>
+            </div>
+            <div class="field">
+              <label for="sujet">Sujet</label>
+              <input id="sujet" name="sujet" type="text" maxlength="200" required aria-describedby="err-sujet">
+              <p id="err-sujet" class="field-error"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" maxlength="5000" required aria-describedby="err-message"></textarea>
+              <p id="err-message" class="field-error"></p>
+            </div>
+
+            <button id="submitBtn" class="btn btn-primary" type="submit">Envoyer le message</button>
+            <p id="formHint" class="form-hint"></p>
+            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-name">Kuete Tiopop Junior Jamer</p>
+        
+      </div>
+
+     
+
+      <ul class="footer-social" aria-label="Réseaux sociaux">
+        <li data-social="github" hidden><a href="#" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+        <li data-social="linkedin" hidden><a href="#" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+        <li data-social="instagram" hidden><a href="#" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+        <li data-social="facebook" hidden><a href="#" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+        <li><a href="https://wa.me/237654793535" data-link="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Kuete Tiopop Junior Jamer. </p>
+    </div>
+  </footer>
+
+  <button id="toTop" class="to-top" type="button" aria-label="Revenir en haut de la page">
+    <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg>
+  </button>
+</body>
+</html>
